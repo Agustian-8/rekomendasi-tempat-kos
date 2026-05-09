@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* Menerapkan font Inter ke seluruh elemen di aplikasi Streamlit */
+html, body, [class*="st-"] {
+    font-family: 'Inter', sans-serif;
+}

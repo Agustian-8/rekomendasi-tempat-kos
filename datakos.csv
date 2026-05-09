@@ -1,0 +1,204 @@
+Nama Kos,Alamat Kos,Harga Kos,Jarak,Jenis Kos,Rawan Banjir,Fasilitas Kos,Keamanan,Kebersihan,Rating
+Kos Dayang,"JL. Sungai Raya Dalam, Gg. Raya VII",550000,2.0,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama, Penjaga Kos",Cukup Aman,Cukup Bersih,5
+Kost Pondok Ari Tipe H,JL. Imam Bonjol No.69 A,500000,2.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, CCTV",Cukup Aman,Cukup Bersih,4
+Pink Kos,JL. Karya baru,600000,2.5,Kos Campur,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, CCTV",Cukup Aman,Sangat Bersih,5
+Kos D4,"JL. Sungai Raya Dalam, Komp. Hosana Savior",400000,2.0,Kos Campur,Tidak,"Kasur, WiFi, K.Mandi Dalam, Ruang Tamu, Dapur Bersama",Kurang Aman,Cukup Bersih,4
+Kos Kak Agus,"JL. Penjara, Gg. Cimahi ",350000,5.0,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, TV, K.Mandi Luar, Ruang Tamu, Dapur Bersama, Tanpa WiFi",Cukup Aman,Cukup Bersih,5
+Kos Jasmin I,"JL. Sepakat II, Blok M",350000,0.3,Kos Putri,Iya,"Meja Belajar, Lemari Baju, WiFi, K.Mandi Luar, CCTV",Cukup Aman,Kurang Bersih,4
+Kos Karya Baru 6,JL. Karya Baru 6,800000,1.9,Kos Putra,Iya,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kos Jasmine,JL. Sepakat II,350000,2.0,Kos Putri,Tidak,"Lemari Baju, WiFi, K.Mandi Luar",Kurang Aman,Kurang Bersih,4
+Kopiocity Kos,JL. Sepakat II,650000,1.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, CCTV, Dapur Bersama",Cukup Aman,Kurang Bersih,4
+Kos Sepakat Raya,"JL. Sepakat II, Blok C1 ",500000,0.2,Kos Putri,Tidak,"Lemari Baju, WiFi, K.Mandi Luar, CCTV, Dapur Bersama",Cukup Aman,Kurang Bersih,4
+Kost Dempo ,JL. Sepakat II,1800000,0.5,Kos Campur,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, TV, AC, K.Mandi Dalam, Ruang Tamu, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Aulia,"JL Sepakat II, Blok S No 10",800000,2.0,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam",Cukup Aman,Sangat Bersih,5
+JN Kos,JL. Sungai Raya Dalam,550000,3.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Dapur Bersama, R.Jemur",Sangat Aman,Sangat Bersih,5
+Kos Alesha,JL. Reformasi,650000,2.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin,WiFi, K.Mandi Dalam, CCTV, Dapur Bersama",Kurang Aman,Kurang Bersih,4
+Kos Sederhana,"JL. Parit H.Husin I, Gg. Sederhana",600000,3.0,Kos Putri,Tidak,"Kasur, Lemari Baju, WiFi, K.Mandi Luar, CCTV, Dapur Bersama",Cukup Aman,Sangat Bersih,5
+Kos Alinea 1,"JL. Sepakat II, Blok. B No. 10",450000,1.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Dapur Bersama",Sangat Aman,Cukup Bersih,5
+Kost Wawah,"JL. Sungai Raya Dalam, Griya Husada",450000,2.5,Kos Putri,Tidak,"Kasur, WiFi, K.Mandi Luar, Ruang Tamu, Dapur Bersama, CCTV",Cukup Aman,Kurang Bersih,5
+Kos Hj Marina,JL. Sepakat II,300000,0.5,Kos Putri,Iya,"Kasur, WiFi, K.Mandi Luar, CCTV",Cukup Aman,Cukup Bersih,5
+Kos Batara B89,"JL. Sungai Raya Dalam, Bumi Batara 1 Jalur 1",500000,3.6,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, Dapur Bersama",Cukup Aman,Cukup Bersih,5
+Putri Kos Tipe B,"JL. Sepakat II, Gg. Citra Mandiri",550000,1.0,Kos Putri,Iya,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, TV, K.Mandi Luar, CCTV, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Putri Kos Tipe A,"JL. Sepakat II, Gg Citra Mandiri No 25",600000,2.9,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, TV, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama",Cukup Aman,Kurang Bersih,4
+Kos Pegi,"JL. Karya Kita, Gg. Karya Rumah No 8",450000,3.0,Kos Putri,Tidak,"Kasur, Lemari Baju, WiFi, K.Mandi Luar, Dapur Bersama, R.Jemur",Kurang Aman,Kurang Bersih,4
+Kos Paris 1,"JL. Parit H.Husin I, Gg. Sukses No. 28",550000,1.1,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, Dapur Bersama",Sangat Aman,Sangat Bersih,5
+Safira Kos,JL. Sepakat II,300000,0.5,Kos Putri,Iya,"Meja Belajar, WiFi, K.Mandi Luar",Cukup Aman,Kurang Bersih,4
+Kos Sepakat,JL. Sepakat II,400000,1.0,Kos Campur,Tidak,"Kasur, WiFi, K.Mandi Dalam",Kurang Aman,Kurang Bersih,4
+Kontrakan,"JL. Purnama, BTN Block Q10",1200000,2.7,Kos Putra,Tidak,"Kasur, Lemari Baju, WiFi, K.Mandi Dalam, Ruang Tamu",Cukup Aman,Sangat Bersih,4
+Kos Permata Alam,"JL. Pramuka, Komp Permata Alam Indah",800000,3.0,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, Ruang Tamu",Sangat Aman,Cukup Bersih,5
+Kos Lyla D57,"JL. Sepakat II, Blok D",400000,0.4,Kos Putri,Tidak,"Kasur, WiFi, K.Mandi Luar, Dapur Bersama",Sangat Aman,Cukup Bersih,4
+Kontrakan No.25,"JL. Danau Sentarum, Gg. Nurhadi 2",450000,6.0,Kos Putri,Iya,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, Ruang Tamu, Dapur Bersama",Sangat Aman,Sangat Bersih,4
+Kos Saqina,"JL. Sepakat II, Blok T No.ujung",1300000,1.2,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, WiFi, AC, K.Mandi Dalam, CCTV, Dapur Bersama",Sangat Aman,Cukup Bersih,4
+Abhel Kos,"JL. Sepakat I, Blok Naisyah No.12 B",850000,0.5,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, CCTV",Cukup Aman,Cukup Bersih,5
+Giejar Kos,"JL. Sepakat II, Gg. Padaherang",450000,1.0,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama",Sangat Aman,Cukup Bersih,5
+Kos Ida Crew,"JL. Sungai Raya Dalam, Komp. Srikandi 1 Gg.Asri",350000,4.7,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, WiFi, K.Mandi Luar, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Kontrakan ,"JL. Arteri Supadio, Gg.Buncit Raya Blok A16",450000,6.0,Kos Putra,Iya,"Kasur, Tanpa WiFi, K.Mandi Dalam",Sangat Aman,Kurang Bersih,4
+Kontrakan Bhayangkara Permai,"JL. Sungai Raya Dalam, Srikandi",700000,6.0,Kos Putra,Iya,"Kasur, Lemari Baju, Tanpa WiFi, K.Mandi Dalam, Ruang Tamu",Kurang Aman,Cukup Bersih,4
+Kos Maryati,"JL. Sepakat I, Blok A No.25",500000,2.0,Kos Putra,Tidak,"Kasur, Lemari Baju, WiFi, K.Mandi Luar, Dapur Bersama",Sangat Aman,Cukup Bersih,4
+Kos Shinta,"JL. Sungai Raya Dalam, Komp. Mitra Indah Utama 5",600000,3.2,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, CCTV",Sangat Aman,Cukup Bersih,5
+Mentari Kos,JL. Purnama Sutra ,500000,1.8,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Dapur Bersama",Sangat Aman,Kurang Bersih,4
+Kost Day House,JL. Sungai Raya Dalam No.1,1500000,1.6,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, K.Mandi Dalam, Laundry, WiFi, Ruang Tamu",Sangat Aman,Sangat Bersih,5
+Kos AND,"JL. Sepakat II, Komp. Taman Sepakat",650000,0.4,Kos Putri,Iya,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, WiFi, CCTV, Dapur Bersama",Sangat Aman,Sangat Bersih,5
+Kost Cozy,"JL. Abdurachman Saleh, Gg. Pembangunan",1500000,3.0,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, K.Mandi Dalam, WiFi, Kulkas Bersama, Ruang Tamu, Dapur",Sangat Aman,Sangat Bersih,5
+Kost Sekar Tipe Kecil,"JL. Ketapang, Gg. Berkah",550000,2.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Dalam, TV, WiFi, Ruang Tamu, Dapur Bersama, Ruang Tamu",Cukup Aman,Cukup Bersih,4
+Kost Rizki House Tipe A,"JL. A.Yani, Gg. Karya Baru 7",800000,2.9,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, K.Mandi Dalam, WiFi, CCTV, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Shankara,"JL. Sepakat II, Gg. Karya 3",850000,1.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, Kipas Angin, K.Mandi Dalam, WiFi, Dapur Bersama, Ruang Tamu, Balcon",Sangat Aman,Sangat Bersih,5
+Kost Untan ,"JL. Reformasi, Gg. Pendidikan Jalur A",750000,2.0,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Dalam, R.Jemur, Balcon, CCTV, Dapur Pribadi, Tanpa WiFi",Sangat Aman,Cukup Bersih,4
+Kost Oranje,"JL. Sepakat II, Komp. Bumi Sepakat Permai",1700000,4.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, TV, AC, Penjaga Kos, K.Mandi Dalam, WiFi, Dapur Pribadi, CCTV, Laundry",Sangat Aman,Sangat Bersih,5
+Kost Panda Tipe A,JL. Djaka Graha,900000,1.6,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, Kipas Angin, K.Mandi Dalam, WiFi, Kulkas, Dapur Bersama, Ruang Tamu",Sangat Aman,Cukup Bersih,5
+Kos Tria,JL. Karya Kita ,580000,2.2,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Dapur Pribadi, K.Mandi Luar, WiFi",Cukup Aman,Cukup Bersih,4
+Pesona Griya Kost,"JL. Karya Kita, Gg. Karya IV",1500000,2.3,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, Ruang Tamu, WiFi, Kulkas Bersama, TV, Dapur Pribadi",Sangat Aman,Sangat Bersih,5
+Kost Aini,JL. Djaka Graha,1200000,1.4,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja, AC, K.Mandi Dalam, WiFi, Musholla, Dapur Bersama, Ruang Tamu",Sangat Aman,Sangat Bersih,5
+Kost Mega Tipe B,JL. Tanjung Sari,800000,2.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, WiFi, Dapur Pribadi, Ruang Tamu",Cukup Aman,Sangat Bersih,5
+Pipit Kos,JL. Merdeka,500000,4.8,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, TV, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama",Cukup Aman,Cukup Bersih,5
+Kos Putri Bunda,"JL. Sepakat II, Blok M",600000,0.6,Kos Putri,Iya,"Kasur, Lemari Baju, K.Mandi Dalam, Ruang Tamu, CCTV, Dapur, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Kos Anugrah,JL. Sepakat II,1300000,1.0,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, TV, AC, K.Mandi Dalam, CCTV",Sangat Aman,Sangat Bersih,5
+Kos Nafisha,"JL. Sepakat II, Komp. Bumi Sepakat Permai",550000,1.5,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, CCTV, Dapur Bersama",Sangat Aman,Sangat Bersih,4
+Kost 88,JL. Tanjung Raya 2,600000,6.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, Ruang Tamu, Dapur Bersama",Cukup Aman,Sangat Bersih,4
+Kost Putri Tegalsari,"JL. Karya Kita, Gg. Tegalsari No 17",700000,2.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, Tempat Parkir, CCTV, Dapur, Kulkas Bersama",Sangat Aman,Sangat Bersih,5
+Kos Griya Azka,"JL. Ampera, Gg. Silajul Karya",600000,5.2,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Dalam, CCTV, Dapur Bersama",Cukup Aman,Sangat Bersih,5
+Kos Putri Ungu,JL. Sepakat II,380000,0.5,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, CCTV, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Bamboe Kos,JL. HM Suwignyo,400000,6.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, CCTV, Dapur Bersama, Tanpa WiFi",Kurang Aman,Kurang Bersih,4
+Kost Hayashi,JL. Bumi Sepakat Permai No.2,1200000,1.7,Kos Putri,Iya,"Kasur, Meja, Lemari Baju, Dapur Pribadi, K.Mandi Dalam, WiFi, Kulkas Bersama, CCTV, Ruang Tamu",Sangat Aman,Sangat Bersih,5
+Kost Green,JL. Aloe Vera,600000,3.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Dapur Bersama, R.Jemur",Sangat Aman,Cukup Bersih,4
+Kos Jingga,"JL. Sepakat II, Blok L",700000,0.5,Kos Putra,Tidak,"Kasur, Kipas Angin, K.Mandi Dalam, WiFi, Dapur Bersama ",Sangat Aman,Cukup Bersih,4
+Kost Rifa,JL. Karya Kita,700000,2.2,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Dalam, WiFi, Dapur, R.Jemur",Sangat Aman,Sangat Bersih,4
+Kost Enggang,"JL. Sepakat II, Gg. Raflesia",700000,1.1,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja, K.Mandi Luar, WiFi, TV, Dapur Bersama",Sangat Aman,Cukup Bersih,4
+Kost Citra Perdana 1,JL. Perdana,400000,2.5,Kos Putra,Tidak,"Kasur, Kipas Angin,  K.Mandi Luar, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Melati 18,JL. Sepakat II Gg. Melati,600000,1.2,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, WiFi, TV, Ruang Tamu, Dapur, Dispenser",Sangat Aman,Sangat Bersih,5
+JH Kost,"JL. Parit H.Husin I, Gg. Belitung 1 No.23",450000,2.0,Kos Campur,Tidak,"Kasur, Lemari baju, K.Mandi Luar, Dapur  bersama, Jemuran, Tanpa WiFi",Sangat Aman,Kurang Bersih,4
+Shasha Kost,"JL. Sepakat I, Gg. Busri No.98",550000,1.5,Kos Putri,Tidak,"Kasur, Lemari baju, Kipas Angin, Kulkas, K.Mandi luar, WiFi, CCTV, Dapur Bersama, Balcon",Cukup Aman,Sangat Bersih,5
+Kos H2O,"JL. Parit H. Husin I, Gg. Alqadar",650000,1.5,Kos Putri,Tidak,"Kasur, Meja Belajar, TV, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Bersama",Cukup Aman,Cukup Bersih,5
+MyKost,"JL. Sepakat II, Blok T",1200000,1.1,Kos Campur,Tidak,"Kasur, Meja Belajar, Lemari Baju, AC, K.Mandi Dalam, WiFi, Dapur Pribadi, Ruang Tamu, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Nadia,"JL. Karya Baru, Gg. Karya Baru III",600000,2.9,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, Dapur Bersama, WiFi",Cukup Aman,Cukup Bersih,4
+Kost Comfy House ,"JL. Ahmad Yani, Parit Tokaya",1600000,1.7,Kos Campur,Tidak,"Kasur, AC, K.Mandi Dalam, Dapur Bersama, Laundry, R.Jemur, Ruang Tamu, Penjaga Kos, CCTV, WiFi",Sangat Aman,Sangat Bersih,5
+Kost Grace,JL. Villa Losari Asri,1000000,3.6,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Dalam, WiFi, AC, R.Jemur",Sangat Aman,Cukup Bersih,5
+Kos Pelangi,"Jl. Veteran, No. 8",400000,5.0,Kos Putra,Tidak,"Kasur, Kipas Angin, WiFi, K.Mandi Luar, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost MIU 1,JL. Sungai Raya Dalam,600000,2.1,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, Dapur Bersama",Cukup Aman,Sangat Bersih,4
+Kost Sleep,"JL. Aloevera, Gg. Bersaudara",1550000,2.2,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, TV, AC, K.Mandi Dalam, WiFi, Ruang Tamu, Kulkas Bersama, Dapur Pribadi, Balcon, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Siaga Jaya,"JL. Siaga, Gg. Siaga Jaya",800000,3.2,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, WiFi, Dapur, CCTV,  Ruang Tamu, Penjaga Kos, WiFi",Sangat Aman,Cukup Bersih,4
+Kost Al Bait 2,"JL. Karya Baru, Gg. Karya Baru 1",1000000,3.1,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, WiFi, CCTV, Musholla, R.Jemur, Penjaga Kos",Cukup Aman,Cukup Bersih,5
+Kost Dinoviqla 1,JL. Adi Sucipto,1000000,3.2,Kos Campur,Tidak,"Kasur, AC, K.Mandi Dalam, WiFi, Dapur Bersama, R.Jemur, Ruang Tamu, Balcon, CCTV",Cukup Aman,Sangat Bersih,4
+Kost Sahabat,JL. Karya Baru,550000,1.2,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, CCTV, Balcon, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Kost Bayoe,JL. Sepakat II Komp. Sepakat Indah Residence,1300000,2.3,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, TV, AC, K.Mandi Luar, WiFi, CCTV, Ruang Tamu, R.Santai, Dapur Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Nurmala,"JL. Karya Baru, Gg. Purnama 1",600000,2.8,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, WiFi, CCTV, Ruang Tamu, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Enter,JL. Karya Baru,1300000,2.3,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, Ruang Tamu, Dapur Pribadi, Kulkas Bersama, Disepenser, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Permata House,"JL. Parit H. Husin II, Komp. Permata Griya",1800000,2.3,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, TV, AC, K.Mandi Dalam, Shower, WiFi, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Pradipta,"JL. Sungai Raya Dalam, Gg. Raya 6",1100000,2.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Sofa, AC, K.Mandi Dalam, R.Santai, TV, Balcon, Dapur, R.Jemur, Penjaga Kos, WiFi",Sangat Aman,Sangat Bersih,4
+Kost Zayn,JL. Reformasi Untan,1100000,2.2,Kos Putri,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, Ruang Tamu, Dapur, R.Jemur, CCTV, WiFi",Cukup Aman,Sangat Bersih,4
+Kost New Peniti ,"JL. Imam Bonjol, Gg. Peniti Baru No.F9",600000,2.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Bersama, TV, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Papandayan,"JL. Sepakat II, Blok S",750000,1.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, WiFi, R.Jemur, Dapur Pribadi ",Cukup Aman,Cukup Bersih,4
+Kost Bidan Suriati,"JL. Perdana, Blok L-M",900000,2.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Sofa, AC, K.Mandi Luar, Ruang Tamu, Penjaga Kos, WiFi",Sangat Aman,Cukup Bersih,5
+Kost Tom & Jerry,"JL. Sepakat II, Gg. Anggrek No.2",550000,1.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, WiFi, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Wardana ,"JL. Reformasi, Gg. Matematika",550000,2.3,Kos Campur,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, WiFi",Cukup Aman,Cukup Bersih,4
+Kost 2T Muslimah,"JL. Parit H.Husin I, Gg. Alqadar",1100000,1.3,Kos Putri,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, WiFi, CCTV, Dapur Pribadi, Kulkas Bersama, Dispenser,  R.Jemur, R. Santai, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kos Ungu,"JL. Karya Baru, Gg. Karya Baru VI",1600000,2.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, Disepenser, K.Mandi Dalam, CCTV, Musholla, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Ad Dhuha,"JL. Sepakat II, Jalan Karya IX",1300000,2.0,Kos Putri,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, WiFi, CCTV, Dapur Pribadi, R.Jemur, Penjaga Kos",Sangat Aman,Cukup Bersih,5
+Kost Zed,"JL. Parit Haji Husin II, Gg. Pemda 2 No.12",1400000,2.6,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, TV, AC, K.Mandi Dalam, WiFi, Ruang Tamu, Dapur Pribadi, Kulkas Bersama, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Aman ,"JL. Imam Bonjol, Gg. Haji Aman",700000,1.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, CCTV, Dapur Bersama, R.Jemur, Ruang Tamu, Kulkas Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Kost Rooftop,"JL. Parit H. Husin II, Gg. H. Khalifah",1700000,0.8,Kos Campur,Tidak,"Kasur, Meja Belajar, Lemari Baju, AC, TV, Kulkas Bersama, K.Mandi Dalam, WiFi, CCTV, Ruang Tamu, Dapur Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Balimas,"JL. Parit H. Husin II, Komp. Bali Mas II",1500000,2.3,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, CCTV, Kulkas Bersama, Dispenser, R.Jemur, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Salma,"JL. Sungai Raya Dalam, Vila Kencana 2",1500000,4.2,Kos Putri,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, K.Mandi Dalam, WiFi, Dapur Pribadi, R.Jemur, CCTV",Cukup Aman,Sangat Bersih,5
+Kost Fatimah,"JL. Parit H.Husin II, Grand Paris",1200000,3.2,Kos Putri,Tidak,"Kasur, Lemari Baju, TV, AC, Meja Belajar, Dapur Pribadi, K.Mandi Dalam, WiFi, Ruang Tamu, Kulkas Bersama, Musholla, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Bene A3,"JL. Parit H.Husin II, Gg. Hidayah 1",1600000,3.4,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, AC, TV, Dispenser, K.Mandi Dalam, Ruang Tamu, R.Jemur, Dapur, Laundry, Balcon",Sangat Aman,Sangat Bersih,5
+Kost Dahome,"JL. Sepakat II, Gg. Sospol",1800000,1.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, TV, AC, K.Mandi Dalam, WiFi, Kulkas Bersama, Ruang Tamu, Dapur Bersama, Musholla, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost K Home,JL. Parit H. Husin II,1200000,2.6,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Pribadi, CCTV, TV, Kulkas Bersama, R.Jemur",Sangat Aman,Sangat Bersih,5
+Kost Untan Paris 2 Residence,Jl. Parit H. Husin II,1500000,3.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, Laundry, Dapur Bersama, Kulkas Bersama, Ruang Tamu, Penjaga Kos",Sangat Aman,Cukup Bersih,4
+Kost T&T Cozy House,JL. Sungai Raya Dalam,1500000,5.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Dapur Pribadi, Meja Belajar, AC, K.Mandi Dalam, WiFi, Ruang Tamu, Penjaga Kos",Sangat Aman,Cukup Bersih,4
+Kost Aman Tipe A,JL. Parit H Muksin,1000000,6.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Dalam, WiFi, Ruang Tamu, Dapur Pribadi, Laundry, Balcon, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Kost Hera,JL. Parit H Muksin 2,300000,5.6,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, K.Mandi Luar, Dapur Bersama",Kurang Aman,Cukup Bersih,4
+Kost Rumah Serdam,"JL. Sungai Raya Dalam, Komp. Royal Serdam 2",500000,4.2,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, CCTV, R.Jemur, Penjaga Kos",Sangat Aman,Cukup Bersih,4
+Kost Ummi Tipe C,JL. Karvin,1300000,3.2,Kos Putra,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, K.Mandi Luar, WiFi, CCTV, R.Jemur, Balcon, Ruang Tamu, Dapur Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Bpk Faisal,JL. Tanjung Sari,1400000,1.3,Kos Putra,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, TV, K.Mandi Dalam, Kulkas Bersama, Laundry, Ruang Tamu, Balcon, CCTV",Sangat Aman,Sangat Bersih,5
+Kost Saraz Orange,JL. Danau Sentarum,1100000,6.0,Kos Campur,Tidak,"Kasur, AC, WiFi, Lemari Baju, K.Mandi Dalam, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Rendy Tipe B,"JL. Dr. Wahidin, Komp. PU Jalur II",700000,6.0,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Luar, WiFi, TV, Dapur Bersama, Ruang Tamu, Kulkas, Balcon",Cukup Aman,Sangat Bersih,5
+Kost Sentarum Indah,JL. Danau Sentarum,1000000,6.0,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, Dapur Pribadi, K.Mandi Dalam",Cukup Aman,Cukup Bersih,4
+Kost Ibu Elny,JL. Karya Baru III,1600000,2.9,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Luar, WiFi, Kulkas, Ruang Tamu, Balcon, R.Jemur, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Gajahmada 17,"JL. Gajahmada, Gg. Gajahmada 19",700000,4.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Luar, WiFi",Cukup Aman,Sangat Bersih,4
+Kost Davi Executive,"JL. Karya Baru, Gg. Karya Baru 1",1500000,3.1,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, K.Mandi Dalam, WiFi, Dapur Pribadi, Balcon, Kulkas Bersama, Ruang Tamu, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Diva Kost,"JL. Kesehatan , Gg. Sumber Agung 3",1000000,5.9,Kos Putri,Tidak,"Kasur, AC, K.Mandi Dalam, WiFi, CCTV,  Dapur Pribadi, R.Makan, Ruang Tamu, R.Jemur, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost 17 Indah,"JL. Tanjung Pura, Gg. Tujuh Belas",500000,3.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, TV, WiFi, Dapur Bersama, K.Mandi Luar",Cukup Aman,Cukup Bersih,4
+Kost GM House,JL. H. Agus Salim,650000,4.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, R.Tamu, CCTV, Dapur Bersama, Balcon",Cukup Aman,Sangat Bersih,5
+Kost Berkasih,JL. Swadaya No.09E,600000,4.1,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, TV, K.Mandi Luar, WiFi, CCTV, Dapur Bersama, Ruang Tamu, Balcon, R.Jemur",Cukup Aman,Sangat Bersih,5
+Kos Irama ,JL. Setia Budi,1000000,4.1,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, WiFi, Dapur Pribadi, K.Mandi Luar, R.Jemur, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Kost Lenny,JL. Ketapang,1200000,3.7,Kos Campur,Tidak,"Kasur, Sofa, TV, K.Mandi Dalam, Ruang Tamu, R.Jemur, CCTV, Dapur Pribadi, Kulkas Bersama, Kantin, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Jalan Surya,JL. Tanjung Pura,750000,4.5,Kos Putri,Tidak,"Kasur, Lemari Baju, AC, K.Mandi Dalam, WiFi",Cukup Aman,Cukup Bersih,4
+Kost Pondok Intan Tipe D,JL. H. Siradj,700000,3.2,Kos Campur,Tidak,"Kasur, Meja Belajar, Kipas Angin, K.Mandi Luar, WiFi, R.Jemur, Ruang Tamu, TV, CCTV",Cukup Aman,Cukup Bersih,5
+Kost Perdana Agung,"JL. Perdana, Adi Perdana",1550000,2.7,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, Laundry, Dapur Pribadi, Ruang Tamu, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost DeDzakir 1,JL. Sulawesi,900000,3.9,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Dalam, Dispenser, CCTV",Cukup Aman,Sangat Bersih,5
+Kost Sheza Tipe A,"JL. Sulawesi, Gg. H. Sarah",900000,4.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Dapur Pribadi, K.Mandi Dalam, WiFi, R.Cuci, R.Jemur",Cukup Aman,Sangat Bersih,5
+Kost Ah Tipe B,"JL. Perintis, Gg. Perintis 1",800000,4.1,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Luar, CCTV, Balcon, R.Jemur, Dapur Bersama",Cukup Aman,Sangat Bersih,5
+Kost Mak Bhona,JL. Wonoyoso I No.17H,500000,4.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, WiFi, CCTV, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Inland,"JL. Sulawesi, Gg. H. Sarah",1500000,3.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, WiFi, TV, AC, K.Mandi Dalam, Kulkas Bersama, Dapur Bersama, R.Jemur, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Kost Surya Tipe A,"JL. Moh. Sohor, Gg. Mekar",600000,3.3,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, Ruang Tamu, R.Jemur, Dapur Bersama ",Cukup Aman,Cukup Bersih,4
+Kost SS,"JL. Purnama 1, Gg. Purnama Jaya no.45",600000,3.8,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, Ruang Tamu, R.Jemur, Dapur Bersama, Balcon",Cukup Aman,Cukup Bersih,5
+Kost Gang Melda,"JL. Perintis, Gg. Remaja 1",500000,4.6,Kos Putri,Tidak,"Kasur, Kipas Angin, K.Mandi Luar, WiFi, Ruang Tamu, Balcon, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Dedi Tipe A,JL. Ampera,600000,6.5,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, TV, CCTV, R.Tamu, R.Jemur, Dapur Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Khalisa Home Syariah,"JL. Ampera, Gg. Alam No.12 B",1400000,6.7,Kos Putra,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, K.Mandi Luar, Kulkas Bersama, Ruang Tamu, R.Jemur, Laundry, WiFi, Musholla, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kos Pertiwi,"JL. Prof M. Yamin, Gg. Pertiwi",400000,6.6,Kos Putri,Tidak,"Kasur, Meja Belajar, Lemari Baju, WiFi. K.Mandi Luar, CCTV, Dapur Bersama",Cukup Aman,Sangat Bersih,5
+Kost Ellyatun Tarigan I,"JL. Prof M. Yamin, Gg. Swakarya 3",300000,5.4,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Hadjar Tipe C,"JL. Dr. Wahidin, No.1",1300000,6.9,Kos Campur,Tidak,"Kasur, TV, AC, Meja Belajar, Lemari Baju, K.Mandi Dalam, WiFi, CCTV, R.Jemur, Dapur Pribadi, Balcon, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kos Damar,JL. Ampera,600000,7.0,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Dalam, WiFi, Dapur Bersama, Balcon, R.Jemur, CCTV",Cukup Aman,Cukup Bersih,4
+Kost Anisa,JL. Ilham,550000,6.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Bersama, CCTV, Balcon",Cukup Aman,Cukup Bersih,4
+Rumah Kost Hans,"JL. Danau Sentarum, Komp. Cendana Asri",600000,6.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Dalam, WiFi, Dapur Bersama, Ruang Tamu",Cukup Aman,Sangat Bersih,4
+Kost Aji Tipe B,JL. Danau Sentarum,350000,6.7,Kos Campur,Tidak,"Kasur, K.Mandi Luar, WiFi, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Mommy's,"JL. PGA, Gg. Sadar Dalam",600000,5.5,Kos Campur,Tidak,"Kasur, Lemari Baju, Dapur Pribadi, K.Mandi Dalam, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Alkindi,"JL. Mohammad Yamin, Gg. Usaha Maju",500000,6.6,Kos Putra,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, TV, WiFi, R.Jemur, Dapur Bersama, R.Tamu",Cukup Aman,Cukup Bersih,4
+Kost Family,"JL. Kesehatan, Gg. Budiyusmana",400000,6.0,Kos Putri,Tidak,"Kasur, Lemari Baju, WiFi, Dapur Bersama, R.Jemur",Kurang Aman,Cukup Bersih,4
+Kos Hannania,"JL. M.Yamin, Gg. Usaha Bersama 1",550000,5.8,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, K.Mandi Luar, WiFi, R.Jemur, Dapur, CCTV",Cukup Aman,Cukup Bersih,4
+Kost Lim,"JL. K.H Ahmad Dahlan, Gg. Wijaysari",550000,4.2,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Dalam, CCTV, Balcon, R.Jemur, Dapur Bersama",Cukup Aman,Sangat Bersih,5
+Kost K5 Tipe D ,JL. Husni Thamrin,450000,1.7,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, Ruang Tamu, Dapur Bersama, R.Jemur",Kurang Aman,Cukup Bersih,4
+Kost K5 Tipe A,JL. Husni Thmarin,650000,1.7,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, Ruang Tamu, Dapur Bersama, R.jemur, Balcon",Cukup Aman,Sangat Bersih,4
+Kost Zayn House Tipe D,JL. Reformasi Untan,700000,2.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Dalam, Ruang Tamu, R.Jemur, Dapur Bersama",Cukup Aman,Sangat Bersih,4
+Kost Mega Tipe A,JL. Tanjung Sari,700000,2.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Luar, WiFi, Ruang Tamu, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Kost Pondok Intan Tipe C,JL. Haji Siradj,750000,3.3,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, TV,  Meja Belajar, K.Mandi Luar, WiFi, R.Jemur, Ruang Tamu",Cukup Aman,Sangat Bersih,4
+Kost Pondok Intan Tipe B,JL. H.Siradj,750000,3.3,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, TV, Meja Belajar, K.Mandi Dalam, WiFi, R.Jemur, Dispenser, Ruang Tamu",Cukup Aman,Sangat Bersih,4
+Kost Surya Tipe B,"JL. Surya, Gg. Surya Jingga",650000,3.2,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Dalam, WiFi, R.Jemur, R.Santai, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Kost Rizki House Tipe B ,"JL. A.Yani, Gg. Karya Baru 7",1000000,2.9,Kos Putra,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, Dapur Pribadi, WiFi, Penjaga Kos",Sangat Aman,Cukup Bersih,4
+Kost Sekar Tipe A,"JL. Ketapang, Gg. Berkah",600000,2.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Luar, WiFi, R.Jemur, Dapur Bersama, Ruang Tamu, TV, Balcon, CCTV",Cukup Aman,Sangat Bersih,4
+Kost Sekar Tipe Besar,"JL. Ketapang, Gg. Berkah",700000,2.5,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Luar, WiFi, Kulkas Bersama, Dapur Bersama, R.Jemur, R.Tamu, TV, Balcon, CCTV",Cukup Aman,Sangat Bersih,4
+Kost Al Bait 1,"JL. Karya Baru, Gg. Karya Baru 1 No.26",750000,3.1,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Dalam, WiFi, CCTV, Musholla, R.Jemur",Sangat Aman,Cukup Bersih,5
+Kost Exclusive Ummi Tipe B,JL. Untung Suropati,1800000,1.7,Kos Putra,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, K.Mandi Dalam, WiFi, Penjaga Kos, R.Jemur, Dapur Pribadi, Balcon, Ruang Tamu, CCTV",Sangat Aman,Sangat Bersih,5
+Kost Mega Tipe C,JL. Tanjung Sari,1000000,2.0,Kos Putri,Tidak,"Kasur, Lemari Baju, K.Mandi Dalam, WiFi, Ruang Tamu, Dapur Pribadi",Cukup Aman,Sangat Bersih,5
+Kost Pondok Ari Tipe B ,"JL. Imam Bonjol, Gg. Famili",1200000,2.1,Kos Campur,Tidak,"Kasur, Lemari Baju, TV, AC, Meja Belajar, K.Mandi Luar, WiFi, CCTV, Taman, R.Jemur",Sangat Aman,Sangat Bersih,5
+Kost Pondok Ari Tipe E,JL. Imam Bonjol,500000,1.7,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, Taman, CCTV, R.Jemur",Cukup Aman,Sangat Bersih,4
+Kost Pondok Ari Tipe A,JL. Imam Bonjol,600000,1.7,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, TV, K.Mandi Luar, WiFi, Taman, CCTV, R.Jemur",Cukup Aman,Sangat Bersih,4
+Kost Komp UNTAN K32,JL. Sekadau,400000,0.9,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Luar, Dapur Bersama, R.Jemur",Kurang Aman,Cukup Bersih,4
+Kost Seruni Tipe B,JL. Perintis Kemerdekaan,550000,5.0,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, Dapur Bersama, R.Jemur, Ruang Tamu, Penjaga Kos",Cukup Aman,Cukup Bersih,4
+Kost Citra Perdana 2,JL. Perdana,400000,2.7,Kos Putri,Tidak,"Kasur, Kipas Angin, K.Mandi Luar, Dapur Bersama, R.Jemur",Kurang Aman,Cukup Bersih,4
+Kost Panda,JL. Sepakat II,750000,1.2,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, AC, K.Mandi Dalam, WiFi, R.Jemur, Penjaga Kos",Cukup Aman,Cukup Bersih,4
+Kos Sepakat PTK,"JL. Sepakat II, Gg. Anggrek",1200000,1.2,Kos Campur,Tidak,"Kasur, Meja Belajar, Lemari Baju, AC, K.Mandi Dalam, WiFi, Ruang Tamu, R.Jemur, TV, Kulkas Bersama, Dapur Pribadi",Cukup Aman,Sangat Bersih,5
+Kos Hasyim,JL. Danau Sentarum,550000,6.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Gisca Kost,"JL. Sepakat II, Gg. Bahasa",650000,1.7,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama, R.Jemur",Cukup Aman,Sangat Bersih,5
+Kos Ayang,JL. Reformasi,700000,2.1,Kos Putra,Tidak,"Kasur, Meja Belajar, Lemari Baju, WiFi, K.Mandi Luar, Ruang Tamu, CCTV, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Griya Paris,"JL. Parit H.Husin II, Gg. Karya IV",450000,1.8,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, WiFi, K.Mandi Luar, Dapur Bersama",Sangat Aman,Cukup Bersih,4
+Kost Griya Prime,"JL. HM Suwignyo, Gg. Sudiharjo 3 ",1200000,6.5,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja Belajar, AC, TV, K.Mandi Dalam, WiFi, Ruang Tamu, Dapur Bersama, Kulkas Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Amara Kost,"JL. Padat Karya , Gg.Karya Baru No.9",550000,2.8,Kos Putra,Tidak,"Kasur, Lemari Baju, Kipas Angin, Dapur Bersama, K.MandiLuar, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Kost Arikarya Indah,"JL. Arikarya Indah, Gg. Pandawa",500000,7.0,Kos Campur,Tidak,"Kasur, Kipas Angin, K.Mandi Luar, WiFi",Kurang Aman,Cukup Bersih,4
+Kost Omah Tipe A,"JL. Putri Candramidi, Gg. Sanjaya",1700000,4.7,Kos Campur,Tidak,"Kasur, TV, WiFi,  AC, Meja Belajar, Lemari Baju, Kulkas Bersama, Dapur Bersama, R.Jemur, Ruang Tamu, Balcon, CCTV, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost Avel Tipe A2,JL. Sultan Abdurrahman Gg. Bersama ,500000,4.1,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, Dapur Bersama, Ruang Tamu, Balcon",Cukup Aman,Cukup Bersih,4
+Kost Avel Tipe A,JL. Sultan Abdurrahman Gg. Bersama,600000,4.1,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, WiFi, CCTV, Penjaga Kos, R.Jemur, Ruang Tamu, Dapur Bersama",Sangat Aman,Cukup Bersih,5
+Kost Avel Tipe B,"JL. Sultan Abdurrahman, Gg. Bersama",750000,4.1,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Dalam, WiFi, Penjaga Kos, CCTV, Dapur Bersama, Ruang Tamu, R.Jemur, Kantin",Sangat Aman,Sangat Bersih,5
+Kost Suka Hati,"JL. Putri Candramidi, Gg. Suka Hati No.8A",1500000,4.5,Kos Campur,Tidak,"Kasur, Meja Belajar, TV, AC, Lemari Baju, K.Mandi Dalam, WiFi, CCTV, Dapur Pribadi, Penjaga Kos, Kulkas Bersama, R.Jemur",Sangat Aman,Sangat Bersih,5
+Kost Pratama,"JL. Putri Daranante, Gg. Sukarame",1200000,4.5,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, TV, Ruang Tamu, K.Mandi Dalam, WiFi, CCTV, Penjaga Kos, Dapur Bersama, Balcon",Sangat Aman,Sangat Bersih,5
+Kost Kopi Siti,JL. Putri Dara Nante,450000,4.5,Kos Campur,Tidak,"Kasur, K.Mandi Luar, WiFi, CCTV, Penjaga Kos, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kost Pertama Standart,JL. Sultan Syahrir Abdurrahman,400000,4.1,Kos Putra,Tidak,"Meja, Lemari Baju, Kipas Angin, K.Mandi Luar, R.Jemur,Penjaga Kos, Tanpa WiFi",Kurang Aman,Cukup Bersih,4
+Kost Abang Edendi,JL. Ahmad Yani II,800000,6.2,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, K.Mandi Luar, Ruang Tamu, R.Jemur, Dapur Bersama, Tanpa WiFi",Cukup Aman,Cukup Bersih,5
+Al Muslim,JL. Sepakat II,350000,0.5,Kos Putra,Iya,"K.Mandi Luar, CCTV",Cukup Aman,Kurang Bersih,4
+Risqi Kost,"JL. Ampera, Gg. Babussalam",400000,7.0,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, CCTV, K.Mandi Luar, Ruang Tamu, Dapur Bersama, Penjaga Kos",Sangat Aman,Sangat Bersih,4
+Kost DTA,"JL. Perintis Kemerdekaan, Komp. Gerbang Permata Asri",580000,5.1,Kos Putri,Tidak,"Kasur, Ruang Tamu, Dapur Bersama, CCTV, K.Mandi Luar, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Kost Anggrek,"JL. Sepakat II, Gg. Anggrek No. 7",1000000,1.1,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Tanpa WiFi, K.Mandi Luar, Dapur Bersama, CCTV",Cukup Aman,Cukup Bersih,4
+Kost Tanjung Sari,"JL. Imam Bonjol, Gg. Tanjungsari",500000,1.8,Kos Putra,Tidak,"Kasur, TV, K.Mandi Dalam, Tanpa WiFi, Ruang Tamu, Dapur Bersama",Cukup Aman,Cukup Bersih,4
+Kos Rafa,"JL. Sepakat II, Komp. Sepakat Griya Utama",450000,1.3,Kos Putri,Tidak,"Kasur, K.Mandi Luar, Tanpa WiFi, Dapur Bersama",Cukup Aman,Kurang Bersih,4
+Griya Cahaya,JL. Uray Bawadi Gg. Suditrisno No.8 ,700000,5.3,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Kipas Angin, Ruang Tamu, Dapur Bersama, TV, Kulkas Bersama, R.Jemur",Cukup Aman,Sangat Bersih,5
+Kos Impian,"JL. Pangeran Natakusuma, Gg. Melati",700000,5.9,Kos Campur,Tidak,"Kasur, Lemari Baju, Meja belajar, TV, Tanpa WiFi, K.Mandi Dalam, Ruang Tamu",Cukup Aman,Cukup Bersih,5
+Kos Muslimah,"JL. Silat K-192, Komp. Untan",500000,1.4,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, K.Mandi Luar, R.Jemur, Ruang Tamu, Dapur Bersama, WiFi",Cukup Aman,Cukup Bersih,4
+Kos Lestari,"JL. Parit H. Husin I, No.83",500000,1.2,Kos Putri,Tidak,"Kasur, Lemari Baju, Meja Belajar, Dapur Bersama, Kulkas Bersama, K.Mandi Dalam, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Kos Paviliun,"JL. Parit H.Husin II, Gg. Mandala",1000000,2.9,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, WiFi, K.Mandi Dalam, Dapur Bersama",Cukup Aman,Sangat Bersih,4
+Kos Gama 15,"JL. Gajah Mada 15, No. 48 ",600000,4.7,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, Dapur Bersama, K.Mandi Luar, Ruang Tamu, Tanpa WiFi",Cukup Aman,Cukup Bersih,4
+Kost Gita I & II,"JL. Prof. DR. Hamka, Gg.Nilam 3",1400000,5.4,Kos Campur,Tidak,"Kasur, Lemari Baju, AC, Meja Belajar, TV, K.Mandi Dalam, WiFi, Kantin, R.Jemur, Ruang Tamu, Penjaga Kos",Sangat Aman,Sangat Bersih,5
+Kost AzZahra,"JL. H. Rais A. Rachman, Gg. Sampang",650000,6.1,Kos Putri,Tidak,"Kasur, Lemari Baju, Kipas Angin, Meja Belajar, WiFi, Ruang Tamu, K.Mandi Luar, Dapur Bersama",Cukup Aman,Sangat Bersih,4
+Kos Adi,"JL. Komyos Sudarso, Gg. Rambutan",500000,6.6,Kos Campur,Tidak,"Kasur, Lemari Baju, Kipas Angin, K.Mandi Luar, Dapur Bersama, Tanpa WiFi",Kurang Aman,Cukup Bersih,4
+Kos Atlanta,JL. Ampera,600000,7.0,Kos Putra,Tidak,"Kasur, WiFi, CCTV, K.Mandi Luar, Dapur Bersama, R.Jemur",Cukup Aman,Cukup Bersih,4
+Kos Astra,"JL. Ampera, Gg. Delta",380000,7.0,Kos Putri,Tidak,"Kasur, WiFi, Dapur Bersama, K.Mandi Luar, Kantin",Kurang Aman,Cukup Bersih,4
+kos cantik,jalan ampera,400000,2.0,Kos Putra,Iya,wc luar,Sangat Aman,Sangat Bersih,4
